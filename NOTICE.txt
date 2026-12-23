@@ -1,0 +1,8 @@
+Force 60 FPS is a modification of the Force 30 FPS GoldHEN plugin
+by illusion (illusion0001), from the GoldHEN Plugins Repository:
+https://github.com/GoldHEN/GoldHEN_Plugins_Repository
+
+Licensed under GPL-3.0, the same license as the original project.
+Changes: flip rate 1 (30 FPS) -> 0 (60 FPS); plugin name and
+description updated from force_30_fps / 30 FPS to
+force_60_fps / 60 FPS.

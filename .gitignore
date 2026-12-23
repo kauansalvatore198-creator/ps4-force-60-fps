@@ -1,0 +1,10 @@
+*.o
+*.obj
+*.so
+*.elf
+*.oelf
+bin/
+build/
+common/git_ver.h
+# Upload the .prx as a GitHub Release asset instead of committing it:
+# *.prx
