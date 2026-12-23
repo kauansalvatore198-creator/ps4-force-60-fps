@@ -14,16 +14,19 @@ which passes flip rate `1` (30 FPS). Flip rates: `0` = 60 FPS,
 1. Load GoldHEN 2.3 or newer on your PS4 and enable plugin loading
    in the Plugins menu.
 2. Copy `force_60_fps.prx` to `/data/GoldHEN/plugins/` on the console.
-3. Add it to `/data/GoldHEN/plugins.ini`, for example under `[default]`
-   to load it for every title:
+3. Add it to `/data/GoldHEN/plugins.ini` under the title ID of
+   the game you want it loaded for (recommended, so it only
+   applies to that game). Example for Minecraft Dungeons
+   (`CUSA18797`):
 
    ```ini
-   [default]
-   /data/GoldHEN/plugins/force_60_fps.prx
+   [CUSA18797]
+   /data/GoldHEN/plugins/force_60_fps.prx=true
    ```
 
-   Or list it under a specific title ID section to load it only for
-   that game (recommended).
+   Note the `=true` at the end of the line — that is the format
+   GoldHEN expects. Replace `CUSA18797` with the title ID of
+   your game (it varies by region).
 
 ## Notes / disclaimer
 

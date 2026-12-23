@@ -1,2 +1,5 @@
-[default]
-/data/GoldHEN/plugins/force_60_fps.prx
+# Example entry for /data/GoldHEN/plugins.ini
+# Replace CUSA18797 with the title ID of your game
+# (CUSA18797 is Minecraft Dungeons, EU).
+[CUSA18797]
+/data/GoldHEN/plugins/force_60_fps.prx=true
