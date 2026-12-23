@@ -35,6 +35,20 @@ which passes flip rate `1` (30 FPS). Flip rates: `0` = 60 FPS,
 - Provided **as is**, use at your own risk. This is homebrew for
   consoles running GoldHEN.
 
+## Tested games
+
+Tested on a real PS4 by the author:
+
+| Game | Result | Recommended? |
+| --- | --- | --- |
+| Minecraft Dungeons | Locked 60 FPS, even on the final level at the highest difficulty (platinum save) | Yes |
+| Stray | Around 35-45 FPS | No |
+| Shadow of the Colossus | Around 40 FPS | No |
+
+Results will vary by game: heavier titles simply cannot reach
+60 FPS on the PS4 hardware, so forcing the flip rate only makes
+the frame rate unstable.
+
 ## Build from source
 
 The source in `plugin_src/force_60_fps/` follows the layout of the
