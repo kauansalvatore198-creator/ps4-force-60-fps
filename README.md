@@ -37,7 +37,8 @@ which passes flip rate `1` (30 FPS). Flip rates: `0` = 60 FPS,
 
 ## Tested games
 
-Tested on a real PS4 by the author:
+Tested by the author on a **PS4 Fat** (base model, not Slim or
+Pro), so results on a PS4 Pro may be better:
 
 | Game | Result | Recommended? |
 | --- | --- | --- |
